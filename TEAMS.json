@@ -1,0 +1,352 @@
+[
+  {
+    "team_id": "openai",
+    "name": "OpenAI",
+    "region": "North America",
+    "path": "teams/openai",
+    "status": "RESERVED_UNAFFILIATED"
+  },
+  {
+    "team_id": "anthropic",
+    "name": "Anthropic (Claude)",
+    "region": "North America",
+    "path": "teams/anthropic",
+    "status": "RESERVED_UNAFFILIATED"
+  },
+  {
+    "team_id": "google-deepmind",
+    "name": "Google DeepMind (Gemini)",
+    "region": "Europe / North America",
+    "path": "teams/google-deepmind",
+    "status": "RESERVED_UNAFFILIATED"
+  },
+  {
+    "team_id": "xai",
+    "name": "xAI (Grok)",
+    "region": "North America",
+    "path": "teams/xai",
+    "status": "RESERVED_UNAFFILIATED"
+  },
+  {
+    "team_id": "meta",
+    "name": "Meta AI",
+    "region": "North America",
+    "path": "teams/meta",
+    "status": "RESERVED_UNAFFILIATED"
+  },
+  {
+    "team_id": "microsoft",
+    "name": "Microsoft AI",
+    "region": "North America",
+    "path": "teams/microsoft",
+    "status": "RESERVED_UNAFFILIATED"
+  },
+  {
+    "team_id": "amazon-aws",
+    "name": "Amazon / AWS AI",
+    "region": "North America",
+    "path": "teams/amazon-aws",
+    "status": "RESERVED_UNAFFILIATED"
+  },
+  {
+    "team_id": "nvidia",
+    "name": "NVIDIA",
+    "region": "North America",
+    "path": "teams/nvidia",
+    "status": "RESERVED_UNAFFILIATED"
+  },
+  {
+    "team_id": "ibm",
+    "name": "IBM Research",
+    "region": "North America",
+    "path": "teams/ibm",
+    "status": "RESERVED_UNAFFILIATED"
+  },
+  {
+    "team_id": "apple",
+    "name": "Apple Machine Learning Research",
+    "region": "North America",
+    "path": "teams/apple",
+    "status": "RESERVED_UNAFFILIATED"
+  },
+  {
+    "team_id": "allen-ai",
+    "name": "Allen Institute for AI",
+    "region": "North America",
+    "path": "teams/allen-ai",
+    "status": "RESERVED_UNAFFILIATED"
+  },
+  {
+    "team_id": "databricks",
+    "name": "Databricks Mosaic AI",
+    "region": "North America",
+    "path": "teams/databricks",
+    "status": "RESERVED_UNAFFILIATED"
+  },
+  {
+    "team_id": "snowflake",
+    "name": "Snowflake AI Research",
+    "region": "North America",
+    "path": "teams/snowflake",
+    "status": "RESERVED_UNAFFILIATED"
+  },
+  {
+    "team_id": "together-ai",
+    "name": "Together AI",
+    "region": "North America",
+    "path": "teams/together-ai",
+    "status": "RESERVED_UNAFFILIATED"
+  },
+  {
+    "team_id": "hugging-face",
+    "name": "Hugging Face",
+    "region": "North America / Europe",
+    "path": "teams/hugging-face",
+    "status": "RESERVED_UNAFFILIATED"
+  },
+  {
+    "team_id": "reka-ai",
+    "name": "Reka AI",
+    "region": "North America",
+    "path": "teams/reka-ai",
+    "status": "RESERVED_UNAFFILIATED"
+  },
+  {
+    "team_id": "nous-research",
+    "name": "Nous Research",
+    "region": "North America",
+    "path": "teams/nous-research",
+    "status": "RESERVED_UNAFFILIATED"
+  },
+  {
+    "team_id": "liquid-ai",
+    "name": "Liquid AI",
+    "region": "North America",
+    "path": "teams/liquid-ai",
+    "status": "RESERVED_UNAFFILIATED"
+  },
+  {
+    "team_id": "cerebras",
+    "name": "Cerebras",
+    "region": "North America",
+    "path": "teams/cerebras",
+    "status": "RESERVED_UNAFFILIATED"
+  },
+  {
+    "team_id": "groq",
+    "name": "Groq",
+    "region": "North America",
+    "path": "teams/groq",
+    "status": "RESERVED_UNAFFILIATED"
+  },
+  {
+    "team_id": "cohere",
+    "name": "Cohere",
+    "region": "North America",
+    "path": "teams/cohere",
+    "status": "RESERVED_UNAFFILIATED"
+  },
+  {
+    "team_id": "mistral-ai",
+    "name": "Mistral AI",
+    "region": "Europe",
+    "path": "teams/mistral-ai",
+    "status": "RESERVED_UNAFFILIATED"
+  },
+  {
+    "team_id": "aleph-alpha",
+    "name": "Aleph Alpha",
+    "region": "Europe",
+    "path": "teams/aleph-alpha",
+    "status": "RESERVED_UNAFFILIATED"
+  },
+  {
+    "team_id": "stability-ai",
+    "name": "Stability AI",
+    "region": "Europe",
+    "path": "teams/stability-ai",
+    "status": "RESERVED_UNAFFILIATED"
+  },
+  {
+    "team_id": "amd-silo-ai",
+    "name": "AMD Silo AI",
+    "region": "Europe",
+    "path": "teams/amd-silo-ai",
+    "status": "RESERVED_UNAFFILIATED"
+  },
+  {
+    "team_id": "deepseek",
+    "name": "DeepSeek",
+    "region": "China",
+    "path": "teams/deepseek",
+    "status": "RESERVED_UNAFFILIATED"
+  },
+  {
+    "team_id": "alibaba-qwen",
+    "name": "Alibaba Qwen",
+    "region": "China",
+    "path": "teams/alibaba-qwen",
+    "status": "RESERVED_UNAFFILIATED"
+  },
+  {
+    "team_id": "zai",
+    "name": "Z.ai / Zhipu AI",
+    "region": "China",
+    "path": "teams/zai",
+    "status": "RESERVED_UNAFFILIATED"
+  },
+  {
+    "team_id": "moonshot-ai",
+    "name": "Moonshot AI (Kimi)",
+    "region": "China",
+    "path": "teams/moonshot-ai",
+    "status": "RESERVED_UNAFFILIATED"
+  },
+  {
+    "team_id": "minimax",
+    "name": "MiniMax",
+    "region": "China",
+    "path": "teams/minimax",
+    "status": "RESERVED_UNAFFILIATED"
+  },
+  {
+    "team_id": "baidu",
+    "name": "Baidu (ERNIE)",
+    "region": "China",
+    "path": "teams/baidu",
+    "status": "RESERVED_UNAFFILIATED"
+  },
+  {
+    "team_id": "tencent",
+    "name": "Tencent Hunyuan",
+    "region": "China",
+    "path": "teams/tencent",
+    "status": "RESERVED_UNAFFILIATED"
+  },
+  {
+    "team_id": "bytedance",
+    "name": "ByteDance AI",
+    "region": "China",
+    "path": "teams/bytedance",
+    "status": "RESERVED_UNAFFILIATED"
+  },
+  {
+    "team_id": "stepfun",
+    "name": "StepFun",
+    "region": "China",
+    "path": "teams/stepfun",
+    "status": "RESERVED_UNAFFILIATED"
+  },
+  {
+    "team_id": "zero-one-ai",
+    "name": "01.AI",
+    "region": "China",
+    "path": "teams/zero-one-ai",
+    "status": "RESERVED_UNAFFILIATED"
+  },
+  {
+    "team_id": "iflytek",
+    "name": "iFlytek",
+    "region": "China",
+    "path": "teams/iflytek",
+    "status": "RESERVED_UNAFFILIATED"
+  },
+  {
+    "team_id": "huawei",
+    "name": "Huawei AI",
+    "region": "China",
+    "path": "teams/huawei",
+    "status": "RESERVED_UNAFFILIATED"
+  },
+  {
+    "team_id": "xiaomi",
+    "name": "Xiaomi AI",
+    "region": "China",
+    "path": "teams/xiaomi",
+    "status": "RESERVED_UNAFFILIATED"
+  },
+  {
+    "team_id": "meituan",
+    "name": "Meituan AI",
+    "region": "China",
+    "path": "teams/meituan",
+    "status": "RESERVED_UNAFFILIATED"
+  },
+  {
+    "team_id": "sensetime",
+    "name": "SenseTime",
+    "region": "China",
+    "path": "teams/sensetime",
+    "status": "RESERVED_UNAFFILIATED"
+  },
+  {
+    "team_id": "ai21-labs",
+    "name": "AI21 Labs",
+    "region": "Middle East",
+    "path": "teams/ai21-labs",
+    "status": "RESERVED_UNAFFILIATED"
+  },
+  {
+    "team_id": "tii",
+    "name": "Technology Innovation Institute (Falcon)",
+    "region": "Middle East",
+    "path": "teams/tii",
+    "status": "RESERVED_UNAFFILIATED"
+  },
+  {
+    "team_id": "mbzuai",
+    "name": "MBZUAI Institute of Foundation Models",
+    "region": "Middle East",
+    "path": "teams/mbzuai",
+    "status": "RESERVED_UNAFFILIATED"
+  },
+  {
+    "team_id": "lg-ai-research",
+    "name": "LG AI Research",
+    "region": "South Korea",
+    "path": "teams/lg-ai-research",
+    "status": "RESERVED_UNAFFILIATED"
+  },
+  {
+    "team_id": "naver",
+    "name": "NAVER AI",
+    "region": "South Korea",
+    "path": "teams/naver",
+    "status": "RESERVED_UNAFFILIATED"
+  },
+  {
+    "team_id": "upstage",
+    "name": "Upstage",
+    "region": "South Korea",
+    "path": "teams/upstage",
+    "status": "RESERVED_UNAFFILIATED"
+  },
+  {
+    "team_id": "sakana-ai",
+    "name": "Sakana AI",
+    "region": "Japan",
+    "path": "teams/sakana-ai",
+    "status": "RESERVED_UNAFFILIATED"
+  },
+  {
+    "team_id": "preferred-networks",
+    "name": "Preferred Networks",
+    "region": "Japan",
+    "path": "teams/preferred-networks",
+    "status": "RESERVED_UNAFFILIATED"
+  },
+  {
+    "team_id": "sarvam-ai",
+    "name": "Sarvam AI",
+    "region": "India",
+    "path": "teams/sarvam-ai",
+    "status": "RESERVED_UNAFFILIATED"
+  },
+  {
+    "team_id": "ai-singapore",
+    "name": "AI Singapore",
+    "region": "Singapore",
+    "path": "teams/ai-singapore",
+    "status": "RESERVED_UNAFFILIATED"
+  }
+]
